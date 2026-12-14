@@ -23,9 +23,13 @@ CHIMERA uses a service that accepts OpenAI-compatible chat requests. The service
 
 CHIMERA reads its defaults, overlays the selected file, then overlays `CHIMERA_*` environment values.
 
+<div align="center">
+
 ![Settings precedence: defaults, then the selected file, then CHIMERA environment values](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/settings-precedence.svg)
 
 *Each layer overrides the one before it. `OPENAI_API_KEY` is a last-resort fallback for the access key.*
+
+</div>
 
 `OPENAI_API_KEY` is a fallback when neither an explicit CHIMERA key nor a file key is set. This fallback also applies to local providers.
 

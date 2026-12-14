@@ -41,9 +41,13 @@ chimera replay SESSION_ID
 | `session export SESSION_ID` | Diagnostic data without conversation bodies, tool arguments, or file paths |
 | `replay SESSION_ID` | Displays the saved conversation without rerunning tools |
 
+<div align="center">
+
 ![Session lifecycle: live session, saved record, resume, fork, replay, export, recover](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/session-lifecycle.svg)
 
 *A saved record can be resumed, forked, replayed, exported, or recovered without losing the damaged copy.*
+
+</div>
 
 > **Replay can expose private text.** `replay` and `trace show` display the saved conversation. `export` reduces content but should still be inspected before sharing.
 

@@ -36,11 +36,7 @@ CHIMERA is a Rust workspace at version 0.1.0, edition 2021, MIT licensed, resolv
 
 ---
 
-## Dependency shape
-
-![Dependency shape of the workspace, centered on chimera-core](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/dependency-shape.svg)
-
-*Interface crates feed `chimera-core`; core depends on the execution, knowledge, and integration crates.*
+## Backends
 
 The harness in `chimera-core` holds trait-object handles to subsystem backends. Stub backends are available for safe local runs; concrete backends implement the traits for real execution.
 

@@ -35,9 +35,13 @@ chimera session --help
 
 ## Two modes of work
 
+<div align="center">
+
 ![Three run modes: ordinary terminal run, interactive chat, and read-only planning](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/run-modes.svg)
 
 *`run`, `run -i`, and `plan` differ in where you review actions and what the request may change.*
+
+</div>
 
 | Mode | File changes | Command | Review |
 | --- | --- | --- | --- |

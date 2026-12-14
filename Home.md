@@ -37,9 +37,13 @@ Ask it to read the code, explain a problem, make a change, or run a check. It ke
 
 ## How a request flows
 
+<div align="center">
+
 ![Request flow from the CLI through the harness to tools, sessions, worlds, and traces](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/request-flow.svg)
 
 *The `chimera` command reaches the harness through `chimera-cli`; the harness drives the agent loop and routes work to tools, sessions, worlds, and traces.*
+
+</div>
 
 The harness receives an objective, drives the model through `run_agent_loop`, routes each tool call through the `ToolRouter`, and records events for replay and audit. File changes and commands pass through approval before they run.
 
@@ -49,9 +53,13 @@ The harness receives an objective, drives the model through `run_agent_loop`, ro
 
 Eighteen crates, grouped by concern:
 
+<div align="center">
+
 ![Workspace map: interface, orchestration, execution, knowledge, and integration crates](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/workspace-map.svg)
 
 *The 18 workspace crates grouped by concern. Arrows show the main dependency direction into `chimera-core`.*
+
+</div>
 
 | Layer | Crates | Responsibility |
 | --- | --- | --- |

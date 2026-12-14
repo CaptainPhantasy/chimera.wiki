@@ -138,9 +138,13 @@ Use `world list` and `world inspect WORLD_ID` to inspect saved worlds.
 
 `ExecutionScope` defines allowed and denied paths, network permission, and commit permission for a run. Approval classes (`ApprovalClass`) gate low, medium, and high-risk actions. Stubs and mocks allow safe local runs without side effects during development and testing.
 
+<div align="center">
+
 ![Approval flow: scope check, risk class, operator review, run or refuse](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/approval-flow.svg)
 
 *An action is checked against the execution scope, classified, and either runs or waits for one exact approval.*
+
+</div>
 
 ---
 

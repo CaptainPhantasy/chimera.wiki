@@ -23,9 +23,13 @@ The interactive screen can stay open while you fix missing settings. `/connect` 
 
 ## Anatomy of the screen
 
+<div align="center">
+
 ![Screen anatomy: header, transcript, composer, status line, and dialogs](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/ui-anatomy.svg)
 
 *The main surfaces of the chat screen.*
+
+</div>
 
 The **status line** shows the selected model, token usage when the service supplies it, the tool count, cost when available, the iteration count, and a shortened session identifier. CHIMERA does not estimate cost.
 
