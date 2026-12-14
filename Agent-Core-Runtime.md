@@ -12,7 +12,7 @@ The runtime lives in `chimera-core`. A `Harness` holds trait-object handles to s
 
 <div align="center">
 
-![Harness phases: intake, decompose, assign creatures, assign worlds, execute, verify, approve, commit, memory update](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/phases.svg)
+![Harness phases: intake, decompose, assign creatures, assign worlds, execute, verify, approve, commit, memory update](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/phases.svg?v=2)
 
 *The harness phase model from intake to memory update.*
 

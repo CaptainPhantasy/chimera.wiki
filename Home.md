@@ -55,7 +55,7 @@ Eighteen crates, grouped by concern:
 
 <div align="center">
 
-![Workspace map: interface, orchestration, execution, knowledge, and integration crates](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/workspace-map.svg)
+![Workspace map: interface, orchestration, execution, knowledge, and integration crates](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/workspace-map.svg?v=2)
 
 *The 18 workspace crates grouped by concern. Arrows show the main dependency direction into `chimera-core`.*
 

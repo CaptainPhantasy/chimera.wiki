@@ -53,7 +53,7 @@ Maintain a single active `main` branch. Use pull requests for all changes.
 
 <div align="center">
 
-![Change flow: feature branch, implementation and tests, workspace tests, formatting and lint, pull request, review and merge](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/change-flow.svg)
+![Change flow: feature branch, implementation and tests, workspace tests, formatting and lint, pull request, review and merge](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/change-flow.svg?v=2)
 
 *The contribution path from feature branch to merge.*
 
