@@ -10,17 +10,9 @@ The runtime lives in `chimera-core`. A `Harness` holds trait-object handles to s
 
 ## The execution phases
 
-```mermaid
-flowchart LR
-    A["Intake"] --> B["Decompose"]
-    B --> C["Assign creatures"]
-    C --> D["Assign worlds"]
-    D --> E["Execute"]
-    E --> F["Verify"]
-    F --> G["Approve"]
-    G --> H["Commit"]
-    H --> I["Memory update"]
-```
+![Harness phases: intake, decompose, assign creatures, assign worlds, execute, verify, approve, commit, memory update](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/phases.svg)
+
+*The harness phase model from intake to memory update.*
 
 | Phase | What happens |
 | --- | --- |
@@ -38,29 +30,9 @@ flowchart LR
 
 `run_agent_loop` in `crates/chimera-core/src/agent.rs` drives the model-and-tool cycle. `run_agent_loop_with_history` runs the same cycle with conversation history attached.
 
-```mermaid
-sequenceDiagram
-    participant U as Operator
-    participant H as Harness
-    participant M as Model provider
-    participant T as ToolRouter
-    participant S as Session store
+![Agent loop sequence between the operator, harness, model provider, tool router, and session store](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/agent-loop.svg)
 
-    U->>H: ObjectiveRequest
-    H->>S: Open or resume session
-    loop Until done or iteration limit
-        H->>M: Messages + tool schemas
-        M-->>H: Text and/or tool calls
-        alt Tool call
-            H->>T: Policy check and approval
-            T-->>H: ToolResult
-            H->>S: Append event
-        else Final answer
-            H-->>U: Answer
-        end
-    end
-    H->>S: Close run with outcome
-```
+*One agent-loop turn: the harness sends messages, receives tool calls or an answer, routes tool calls through review, and records events.*
 
 The maximum number of model/tool steps per request is `agent.max_iterations` (default example: 40). When the limit is reached, progress is saved; resume with a smaller request or intentionally adjust the limit.
 

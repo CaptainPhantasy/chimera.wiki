@@ -23,13 +23,9 @@ The interactive screen can stay open while you fix missing settings. `/connect` 
 
 ## Anatomy of the screen
 
-```mermaid
-flowchart TD
-    H["Header — app and model state"] --> T["Transcript — messages and tool results"]
-    T --> C["Composer — your input"]
-    C --> S["Status line — model, tokens, tools, cost, iterations, session"]
-    H -.-> D["Dialogs — provider, sessions, files, approvals"]
-```
+![Screen anatomy: header, transcript, composer, status line, and dialogs](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/ui-anatomy.svg)
+
+*The main surfaces of the chat screen.*
 
 The **status line** shows the selected model, token usage when the service supplies it, the tool count, cost when available, the iteration count, and a shortened session identifier. CHIMERA does not estimate cost.
 

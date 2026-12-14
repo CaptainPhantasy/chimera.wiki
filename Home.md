@@ -37,16 +37,9 @@ Ask it to read the code, explain a problem, make a change, or run a check. It ke
 
 ## How a request flows
 
-```mermaid
-flowchart LR
-    A["chimera run"] --> B["chimera-cli<br/>main.rs"]
-    B --> C["chimera-core<br/>Harness"]
-    C --> A2["run_agent_loop<br/>model + tools"]
-    C --> D["chimera-tools<br/>ToolRouter"]
-    C --> E["chimera-session<br/>FileSessionStore"]
-    C --> F["chimera-sandbox<br/>WorldManager"]
-    C --> G["chimera-trace<br/>event sink"]
-```
+![Request flow from the CLI through the harness to tools, sessions, worlds, and traces](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/request-flow.svg)
+
+*The `chimera` command reaches the harness through `chimera-cli`; the harness drives the agent loop and routes work to tools, sessions, worlds, and traces.*
 
 The harness receives an objective, drives the model through `run_agent_loop`, routes each tool call through the `ToolRouter`, and records events for replay and audit. File changes and commands pass through approval before they run.
 
@@ -56,46 +49,9 @@ The harness receives an objective, drives the model through `run_agent_loop`, ro
 
 Eighteen crates, grouped by concern:
 
-```mermaid
-flowchart TD
-    subgraph IF["Interface"]
-        CLI["chimera-cli"]
-        TUI["chimera-tui"]
-    end
-    subgraph ORCH["Core orchestration"]
-        CORE["chimera-core"]
-        CFG["chimera-config"]
-        SES["chimera-session"]
-    end
-    subgraph EXEC["Execution and capabilities"]
-        LLM["chimera-llm"]
-        TOOLS["chimera-tools"]
-        SHELL["chimera-shell"]
-        SBOX["chimera-sandbox"]
-        BRW["chimera-browser"]
-        MOB["chimera-mobile"]
-    end
-    subgraph KNOW["Knowledge and records"]
-        MEM["chimera-memory"]
-        TRACE["chimera-trace"]
-        EVAL["chimera-eval"]
-        CRT["chimera-creatures"]
-    end
-    subgraph INTEG["Integration"]
-        MCP["chimera-mcp"]
-        COMMS["chimera-comms"]
-        API["chimera-api"]
-    end
-    CLI --> CORE
-    TUI --> CORE
-    CORE --> LLM
-    CORE --> TOOLS
-    CORE --> SES
-    CORE --> SBOX
-    TOOLS --> SHELL
-    CORE --> MEM
-    CORE --> TRACE
-```
+![Workspace map: interface, orchestration, execution, knowledge, and integration crates](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/workspace-map.svg)
+
+*The 18 workspace crates grouped by concern. Arrows show the main dependency direction into `chimera-core`.*
 
 | Layer | Crates | Responsibility |
 | --- | --- | --- |

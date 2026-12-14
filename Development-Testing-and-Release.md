@@ -51,14 +51,9 @@ Coverage artifacts are produced under `target/llvm-cov` in CI.
 
 Maintain a single active `main` branch. Use pull requests for all changes.
 
-```mermaid
-flowchart LR
-    A["Feature branch"] --> B["Implement + tests"]
-    B --> C["cargo test --workspace"]
-    C --> D["cargo fmt + clippy"]
-    D --> E["Pull request"]
-    E --> F["Review and merge"]
-```
+![Change flow: feature branch, implementation and tests, workspace tests, formatting and lint, pull request, review and merge](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/change-flow.svg)
+
+*The contribution path from feature branch to merge.*
 
 ---
 

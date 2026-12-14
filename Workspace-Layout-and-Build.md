@@ -38,23 +38,9 @@ CHIMERA is a Rust workspace at version 0.1.0, edition 2021, MIT licensed, resolv
 
 ## Dependency shape
 
-```mermaid
-flowchart TD
-    CLI["chimera-cli"] --> CORE["chimera-core"]
-    TUI["chimera-tui"] --> CORE
-    CORE --> CFG["chimera-config"]
-    CORE --> LLM["chimera-llm"]
-    CORE --> TOOLS["chimera-tools"]
-    CORE --> SES["chimera-session"]
-    CORE --> TRACE["chimera-trace"]
-    CORE --> MEM["chimera-memory"]
-    CORE --> CRT["chimera-creatures"]
-    TOOLS --> SHELL["chimera-shell"]
-    TOOLS --> SBOX["chimera-sandbox"]
-    CORE --> MCP["chimera-mcp"]
-    CORE --> COMMS["chimera-comms"]
-    CORE --> API["chimera-api"]
-```
+![Dependency shape of the workspace, centered on chimera-core](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/dependency-shape.svg)
+
+*Interface crates feed `chimera-core`; core depends on the execution, knowledge, and integration crates.*
 
 The harness in `chimera-core` holds trait-object handles to subsystem backends. Stub backends are available for safe local runs; concrete backends implement the traits for real execution.
 

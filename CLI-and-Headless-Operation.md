@@ -35,15 +35,9 @@ chimera session --help
 
 ## Two modes of work
 
-```mermaid
-flowchart LR
-    A["chimera run TEXT"] --> B["Ordinary terminal run"]
-    C["chimera run -i TEXT"] --> D["Interactive chat"]
-    E["chimera plan TEXT"] --> F["Read-only planning"]
-    B --> G["Each action reviewed at the terminal"]
-    D --> H["/approve or /deny"]
-    F --> I["No file changes or shell commands"]
-```
+![Three run modes: ordinary terminal run, interactive chat, and read-only planning](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/run-modes.svg)
+
+*`run`, `run -i`, and `plan` differ in where you review actions and what the request may change.*
 
 | Mode | File changes | Command | Review |
 | --- | --- | --- | --- |
