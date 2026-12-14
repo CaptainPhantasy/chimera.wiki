@@ -25,7 +25,7 @@ The interactive screen can stay open while you fix missing settings. `/connect` 
 
 <div align="center">
 
-![Screen anatomy: header, transcript, composer, status line, and dialogs](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/ui-anatomy.svg)
+![Screen anatomy: header, transcript, composer, status line, and dialogs](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/figures/ui-anatomy.svg)
 
 *The main surfaces of the chat screen.*
 

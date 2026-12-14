@@ -39,7 +39,7 @@ Ask it to read the code, explain a problem, make a change, or run a check. It ke
 
 <div align="center">
 
-![Request flow from the CLI through the harness to tools, sessions, worlds, and traces](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/request-flow.svg)
+![Request flow from the CLI through the harness to tools, sessions, worlds, and traces](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/figures/request-flow.svg)
 
 *The `chimera` command reaches the harness through `chimera-cli`; the harness drives the agent loop and routes work to tools, sessions, worlds, and traces.*
 
@@ -55,7 +55,7 @@ Eighteen crates, grouped by concern:
 
 <div align="center">
 
-![Workspace map: interface, orchestration, execution, knowledge, and integration crates](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/workspace-layers.svg)
+![Workspace map: interface, orchestration, execution, knowledge, and integration crates](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/figures/workspace-layers.svg)
 
 *The 18 workspace crates grouped by concern. Arrows show the main dependency direction into `chimera-core`.*
 

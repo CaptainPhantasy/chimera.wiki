@@ -25,7 +25,7 @@ CHIMERA reads its defaults, overlays the selected file, then overlays `CHIMERA_*
 
 <div align="center">
 
-![Settings precedence: defaults, then the selected file, then CHIMERA environment values](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/settings-precedence.svg)
+![Settings precedence: defaults, then the selected file, then CHIMERA environment values](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/figures/settings-precedence.svg)
 
 *Each layer overrides the one before it. `OPENAI_API_KEY` is a last-resort fallback for the access key.*
 

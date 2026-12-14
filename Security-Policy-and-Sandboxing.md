@@ -140,7 +140,7 @@ Use `world list` and `world inspect WORLD_ID` to inspect saved worlds.
 
 <div align="center">
 
-![Approval flow: scope check, risk class, operator review, run or refuse](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/approval-flow.svg)
+![Approval flow: scope check, risk class, operator review, run or refuse](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/figures/approval-flow.svg)
 
 *An action is checked against the execution scope, classified, and either runs or waits for one exact approval.*
 

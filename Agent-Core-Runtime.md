@@ -12,7 +12,7 @@ The runtime lives in `chimera-core`. A `Harness` holds trait-object handles to s
 
 <div align="center">
 
-![Harness phases: intake, decompose, assign creatures, assign worlds, execute, verify, approve, commit, memory update](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/phases-flow.svg)
+![Harness phases: intake, decompose, assign creatures, assign worlds, execute, verify, approve, commit, memory update](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/figures/phases-flow.svg)
 
 *The harness phase model from intake to memory update.*
 
@@ -36,7 +36,7 @@ The runtime lives in `chimera-core`. A `Harness` holds trait-object handles to s
 
 <div align="center">
 
-![Agent loop sequence between the operator, harness, model provider, tool router, and session store](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/agent-loop.svg)
+![Agent loop sequence between the operator, harness, model provider, tool router, and session store](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/figures/agent-loop.svg)
 
 *One agent-loop turn: the harness sends messages, receives tool calls or an answer, routes tool calls through review, and records events.*
 

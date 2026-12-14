@@ -43,7 +43,7 @@ chimera replay SESSION_ID
 
 <div align="center">
 
-![Session lifecycle: live session, saved record, resume, fork, replay, export, recover](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/session-lifecycle.svg)
+![Session lifecycle: live session, saved record, resume, fork, replay, export, recover](https://raw.githubusercontent.com/wiki/CaptainPhantasy/chimera/diagrams/figures/session-lifecycle.svg)
 
 *A saved record can be resumed, forked, replayed, exported, or recovered without losing the damaged copy.*
 
